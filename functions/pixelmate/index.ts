@@ -18,7 +18,7 @@ const jwks = createRemoteJWKSet(new URL(authJwksUrl));
 const allowedOrigins = new Set([
   "http://localhost:5173",
   "http://127.0.0.1:5173",
-  "https://pixelmate-eight.vercel.app/"
+  "https://pixelmate-eight.vercel.app"
 ]);
 const maximumRequestBytes = 12 * 1024 * 1024;
 const validObjectTypes = new Set(["image", "text", "line", "rect", "triangle", "circle", "freehand"]);
